@@ -189,7 +189,7 @@ public class CharacterVisual : MonoBehaviour
     {
         float time = 0f;
         Color startArms = armsRenderer.materials[0].GetColor("_Tint");
-        //Color startBody = bodyRenderer.materials[0].GetColor("_Tint");
+        Color startBody = bodyRenderer.materials[0].GetColor("_Tint");
         List<Color> hatStartColors = new List<Color>();
         List<Renderer> hatRenderers = new List<Renderer>();
 
@@ -208,7 +208,7 @@ public class CharacterVisual : MonoBehaviour
             float t = time / duration;
 
             armsRenderer.materials[0].SetColor("_Tint", Color.Lerp(startArms, targetColor, t));
-           // bodyRenderer.materials[0].SetColor("_Tint", Color.Lerp(startBody, targetColor, t));
+            bodyRenderer.materials[0].SetColor("_Tint", Color.Lerp(startBody, targetColor, t));
 
             //for (int i = 0; i < hatRenderers.Count; i++)
             //{
@@ -220,7 +220,7 @@ public class CharacterVisual : MonoBehaviour
 
         armsRenderer.materials[0].SetColor("_Tint", targetColor);
 
-       // bodyRenderer.materials[0].SetColor("_Tint", targetColor);
+        bodyRenderer.materials[0].SetColor("_Tint", targetColor);
         //foreach (Renderer ren in hatRenderers)
         //{
         //    ren.materials[0].SetColor("_Tint", targetColor);
