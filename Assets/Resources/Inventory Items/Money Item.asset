@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c9721c3de311841a434383c5f3662f, type: 3}
+  m_Name: Money Item
+  m_EditorClassIdentifier: 
+  <Icon>k__BackingField: {fileID: 2043500120477243013, guid: c620f137216655f419389031f2645de3, type: 3}
+  <DisplayName>k__BackingField: Money
+  <MaxStackSize>k__BackingField: 255
+  <SellValue>k__BackingField: 0
+  <BuyValue>k__BackingField: 0
+  <EntityPrefab>k__BackingField: {fileID: 9179106594254705563, guid: e24c70fc2520c73418192b2f85a9d985, type: 3}
+  <Interactions>k__BackingField:
+  - rid: 2123091205443289088
+  - rid: 1824627674720763904
+  - rid: 1824627674720763905
+  - rid: 1824627674720763906
+  references:
+    version: 2
+    RefIds:
+    - rid: 1824627674720763904
+      type: {class: DropItemAmountInteraction, ns: , asm: Assembly-CSharp}
+      data:
+        Amount: 10
+    - rid: 1824627674720763905
+      type: {class: DropItemAmountInteraction, ns: , asm: Assembly-CSharp}
+      data:
+        Amount: 25
+    - rid: 1824627674720763906
+      type: {class: DropItemAmountInteraction, ns: , asm: Assembly-CSharp}
+      data:
+        Amount: 50
+    - rid: 2123091205443289088
+      type: {class: DropItemInteraction, ns: , asm: Assembly-CSharp}
+      data: 

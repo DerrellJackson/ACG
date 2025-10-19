@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c9721c3de311841a434383c5f3662f, type: 3}
+  m_Name: Shell Item
+  m_EditorClassIdentifier: 
+  <Icon>k__BackingField: {fileID: -1563287026411257018, guid: c620f137216655f419389031f2645de3, type: 3}
+  <DisplayName>k__BackingField: Shell
+  <MaxStackSize>k__BackingField: 8
+  <SellValue>k__BackingField: 5
+  <BuyValue>k__BackingField: 10
+  <EntityPrefab>k__BackingField: {fileID: 4948928236115010337, guid: 11faf41c161df4943af0cda4c7c1262d, type: 3}
+  <Interactions>k__BackingField:
+  - rid: 9204645673225945094
+  - rid: 9204645713486807040
+  references:
+    version: 2
+    RefIds:
+    - rid: 9204645673225945094
+      type: {class: DropItemInteraction, ns: , asm: Assembly-CSharp}
+      data: 
+    - rid: 9204645713486807040
+      type: {class: BuryItemInteraction, ns: , asm: Assembly-CSharp}
+      data: 

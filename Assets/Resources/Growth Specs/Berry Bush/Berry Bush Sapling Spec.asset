@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b92a47ff88023124981d154874c0d2a7, type: 3}
+  m_Name: Berry Bush Sapling Spec
+  m_EditorClassIdentifier: 
+  <GrowthMinInterval>k__BackingField: 60
+  <GrowthMaxInterval>k__BackingField: 120
+  <MaxAge>k__BackingField: 3
+  <MinHealthyHydration>k__BackingField: 0
+  <MaxHealthyHydration>k__BackingField: 2
+  <MaxDamage>k__BackingField: 3
+  <GrownEntity>k__BackingField: {fileID: 3684270253486621166, guid: e04f33e4a19580c4ca4e49e69f4983ab, type: 3}
+  <WitheredEntity>k__BackingField: {fileID: 0}

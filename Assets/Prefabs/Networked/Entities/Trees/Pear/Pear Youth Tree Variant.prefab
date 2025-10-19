@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &4836431259435133282
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 145260747824911935, guid: 20b0e7cc285ab4c4b9ab7e929458c443, type: 3}
+      propertyPath: <GrowthSpec>k__BackingField
+      value: 
+      objectReference: {fileID: 11400000, guid: cecf52eec70f8ca43afdd98aa2ac110f, type: 2}
+    - target: {fileID: 4306531763817699279, guid: 20b0e7cc285ab4c4b9ab7e929458c443, type: 3}
+      propertyPath: SortKey
+      value: 2344134535
+      objectReference: {fileID: 0}
+    - target: {fileID: 4306531763817699279, guid: 20b0e7cc285ab4c4b9ab7e929458c443, type: 3}
+      propertyPath: NetworkedBehaviours.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4306531763817699279, guid: 20b0e7cc285ab4c4b9ab7e929458c443, type: 3}
+      propertyPath: NetworkedBehaviours.Array.data[1]
+      value: 
+      objectReference: {fileID: 4820488734540635591}
+    - target: {fileID: 4306531763817699279, guid: 20b0e7cc285ab4c4b9ab7e929458c443, type: 3}
+      propertyPath: NetworkedBehaviours.Array.data[2]
+      value: 
+      objectReference: {fileID: 9121221270484262445}
+    - target: {fileID: 7115325166546696464, guid: 20b0e7cc285ab4c4b9ab7e929458c443, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7115325166546696464, guid: 20b0e7cc285ab4c4b9ab7e929458c443, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7115325166546696464, guid: 20b0e7cc285ab4c4b9ab7e929458c443, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7115325166546696464, guid: 20b0e7cc285ab4c4b9ab7e929458c443, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7115325166546696464, guid: 20b0e7cc285ab4c4b9ab7e929458c443, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7115325166546696464, guid: 20b0e7cc285ab4c4b9ab7e929458c443, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7115325166546696464, guid: 20b0e7cc285ab4c4b9ab7e929458c443, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7115325166546696464, guid: 20b0e7cc285ab4c4b9ab7e929458c443, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7115325166546696464, guid: 20b0e7cc285ab4c4b9ab7e929458c443, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7115325166546696464, guid: 20b0e7cc285ab4c4b9ab7e929458c443, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7909650802513096773, guid: 20b0e7cc285ab4c4b9ab7e929458c443, type: 3}
+      propertyPath: m_Name
+      value: Pear Youth Tree Variant
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 20b0e7cc285ab4c4b9ab7e929458c443, type: 3}
+--- !u!114 &4820488734540635591 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 142888604826924197, guid: 20b0e7cc285ab4c4b9ab7e929458c443, type: 3}
+  m_PrefabInstance: {fileID: 4836431259435133282}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 284864d5b0a1f1e4aad0c0822c1565f4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &9121221270484262445 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4434747042346727247, guid: 20b0e7cc285ab4c4b9ab7e929458c443, type: 3}
+  m_PrefabInstance: {fileID: 4836431259435133282}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 158639473, guid: e725a070cec140c4caffb81624c8c787, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 

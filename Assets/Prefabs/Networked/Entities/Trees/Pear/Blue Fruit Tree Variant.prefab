@@ -1,0 +1,159 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &954985497463886936
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 55294010848926482, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 36132fa1586499048aec05d1844983c9, type: 2}
+    - target: {fileID: 88641550054843597, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_Name
+      value: Pear
+      objectReference: {fileID: 0}
+    - target: {fileID: 284273202185915778, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 798035055718525027, guid: fe16bba07a893144ab12fa8d497a77fa, type: 3}
+    - target: {fileID: 717026745731717663, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_Name
+      value: Blue Fruit Tree Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 1499883954342596802, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_Name
+      value: Pear
+      objectReference: {fileID: 0}
+    - target: {fileID: 1526212417341009693, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 36132fa1586499048aec05d1844983c9, type: 2}
+    - target: {fileID: 1593064255455345037, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 798035055718525027, guid: fe16bba07a893144ab12fa8d497a77fa, type: 3}
+    - target: {fileID: 2719812066743113520, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: e867146aefc7b004591980a736236079, type: 2}
+    - target: {fileID: 2739853889354954419, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_Name
+      value: Pear
+      objectReference: {fileID: 0}
+    - target: {fileID: 2881019538763794796, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 36132fa1586499048aec05d1844983c9, type: 2}
+    - target: {fileID: 3036348709599293682, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_Name
+      value: Pear
+      objectReference: {fileID: 0}
+    - target: {fileID: 3160926095782514477, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 36132fa1586499048aec05d1844983c9, type: 2}
+    - target: {fileID: 3205760518549981185, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 798035055718525027, guid: fe16bba07a893144ab12fa8d497a77fa, type: 3}
+    - target: {fileID: 3340357993749922749, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 36132fa1586499048aec05d1844983c9, type: 2}
+    - target: {fileID: 3541151892076440563, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 798035055718525027, guid: fe16bba07a893144ab12fa8d497a77fa, type: 3}
+    - target: {fileID: 4225191013422344862, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 36132fa1586499048aec05d1844983c9, type: 2}
+    - target: {fileID: 4245858647081157753, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: SortKey
+      value: 3788106962
+      objectReference: {fileID: 0}
+    - target: {fileID: 4269915797873385289, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: <StumpPrefab>k__BackingField
+      value: 
+      objectReference: {fileID: 7380959062300378870, guid: 485090091a5774b4fad0a331a3be6427, type: 3}
+    - target: {fileID: 4269915797873385289, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: <FruitingSpec>k__BackingField
+      value: 
+      objectReference: {fileID: 11400000, guid: ade00b345c78f2c48aa543b2105dad15, type: 2}
+    - target: {fileID: 4277432620418504001, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_Name
+      value: Pear
+      objectReference: {fileID: 0}
+    - target: {fileID: 4396110729421516210, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 798035055718525027, guid: fe16bba07a893144ab12fa8d497a77fa, type: 3}
+    - target: {fileID: 6339391564036508560, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6339391564036508560, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6339391564036508560, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6339391564036508560, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6339391564036508560, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6339391564036508560, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6339391564036508560, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6339391564036508560, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6339391564036508560, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6339391564036508560, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6917502512512096240, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: e867146aefc7b004591980a736236079, type: 2}
+    - target: {fileID: 7248084625147198116, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_Mesh
+      value: 
+      objectReference: {fileID: 798035055718525027, guid: fe16bba07a893144ab12fa8d497a77fa, type: 3}
+    - target: {fileID: 8235285412966078523, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 36132fa1586499048aec05d1844983c9, type: 2}
+    - target: {fileID: 8338140838706816996, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_Name
+      value: Pear
+      objectReference: {fileID: 0}
+    - target: {fileID: 8544578934860859009, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 36132fa1586499048aec05d1844983c9, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 0fc867d6ff45f254e8098e8a11e49310, type: 3}

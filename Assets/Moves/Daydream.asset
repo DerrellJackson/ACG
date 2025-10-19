@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f150c4ea737d4b04c8f2d20a8604d80a, type: 3}
+  m_Name: Daydream
+  m_EditorClassIdentifier: 
+  moveName: Daydream
+  description: Lower your speed, but increase your health.
+  type: 24
+  targets: 1
+  baseDamage: 0
+  healAmount: 0
+  evasionBoost: 0
+  defenseBoost: 0
+  attackSpeedBoost: -2
+  requiredLevel: 0
+  isUnlockedByDefault: 0
+  allowedRaces: 8
+  buttonColor: {r: 1, g: 1, b: 1, a: 1}

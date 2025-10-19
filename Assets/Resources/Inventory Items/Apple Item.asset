@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c9721c3de311841a434383c5f3662f, type: 3}
+  m_Name: Apple Item
+  m_EditorClassIdentifier: 
+  <Icon>k__BackingField: {fileID: 4928048151516815605, guid: c620f137216655f419389031f2645de3, type: 3}
+  <DisplayName>k__BackingField: Apple
+  <MaxStackSize>k__BackingField: 16
+  <SellValue>k__BackingField: 10
+  <BuyValue>k__BackingField: 25
+  <EntityPrefab>k__BackingField: {fileID: 2149085836870939202, guid: 1147ed3198566cb4e9ef2eb582c555d7, type: 3}
+  <Interactions>k__BackingField:
+  - rid: 9204645673225945089
+  - rid: 9204645713486807042
+  references:
+    version: 2
+    RefIds:
+    - rid: 9204645673225945089
+      type: {class: DropItemInteraction, ns: , asm: Assembly-CSharp}
+      data: 
+    - rid: 9204645713486807042
+      type: {class: PlantItemInteraction, ns: , asm: Assembly-CSharp}
+      data:
+        <PlantedEntity>k__BackingField: {fileID: 3684270253486621166, guid: 04f18db2e8c9aea489167d495da9ebfd, type: 3}

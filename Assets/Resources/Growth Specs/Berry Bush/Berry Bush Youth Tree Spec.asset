@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b92a47ff88023124981d154874c0d2a7, type: 3}
+  m_Name: Berry Bush Youth Tree Spec
+  m_EditorClassIdentifier: 
+  <GrowthMinInterval>k__BackingField: 60
+  <GrowthMaxInterval>k__BackingField: 120
+  <MaxAge>k__BackingField: 3
+  <MinHealthyHydration>k__BackingField: -1
+  <MaxHealthyHydration>k__BackingField: 1
+  <MaxDamage>k__BackingField: 8
+  <GrownEntity>k__BackingField: {fileID: 7099233268719993551, guid: 49921328db82fc04d80105fc773e339d, type: 3}
+  <WitheredEntity>k__BackingField: {fileID: 0}

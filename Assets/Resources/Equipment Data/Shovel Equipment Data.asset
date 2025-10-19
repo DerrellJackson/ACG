@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66f706e5acd28d447a57f2eab0dff007, type: 3}
+  m_Name: Shovel Equipment Data
+  m_EditorClassIdentifier: 
+  <Icon>k__BackingField: {fileID: -8298436510506396524, guid: c620f137216655f419389031f2645de3, type: 3}
+  <AnimationResponse>k__BackingField: {fileID: 11400000, guid: 3016efaf460ce3f4c9e26161a7356185, type: 2}
+  <IdleAnimation>k__BackingField: Shovel
